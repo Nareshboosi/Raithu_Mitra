@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>👨‍🌾 Raithu Mitra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ <header>
+  <!-- Top Navbar -->
+ <nav class="navbar">
+    <!-- Left Section -->
+    <div class="nav-left">
+      <h1>👨‍🌾 Raithu Mitra</h1>
+    </div>
+
+    <!-- Center Section -->
+    <div class="nav-center">
+      <input type="text" id="searchInput" placeholder="Search product" />
+         <!-- <div class="menu-toggle" id="menuToggle"> 
+       <a href="javascript:void(0)" id="logout">Logout</a>
+    </div> -->
+    </div>
+
+    <!-- Right Section -->
+    <div class="nav-right" id="navRight">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart 🛒</a>
+      <a href="order_history.html">📦 Order History</a>
+      <a href="contact.html">Contact Support</a>
+      <a href="javascript:void(0)" id="logout">Logout</a>
+    </div>
+
+    <!-- Hamburger Icon -->
+   
+
+  </nav>
+
+<!-- Page Content -->
+<main class="content">
+  <!-- All your product or other content goes here -->
+</main>
+
+<!-- Bottom Navigation (only visible on tablet/mobile) -->
+<div class="bottom-nav">
+  <a href="index.html" class="bottom-item">Home</a>
+  <a href="cart.html" class="bottom-item">Cart</a>
+  <a href="order_history.html" class="bottom-item">Orders</a>
+  <a href="contact.html" class="bottom-item">Contact</a>
+  
+    <a href="javascript:void(0)" id="logout" class="bottom-item">Logout</a>
+</div>
+
+</header>
+
+
+
+
+
+
+  <section class="filters">
+    <button class="filter active" data-category="all">All</button>
+    <button class="filter" data-category="Seeds">Seeds</button>
+    <button class="filter" data-category="Fertilizer">Fertilizer</button>
+    <button class="filter" data-category="Pesticides">Pesticides</button>
+    <button class="filter" data-category="Equipment">Equipment</button>
+    <button class="filter" data-category="Irrigation">Irrigation</button>
+  </section>
+
+  <section id="productGrid" class="product-grid"></section>
+
+  <footer>
+    <p>© 2025 Raithu Mitra | Empowering Farmers with Smart Solutions</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="auth.js"></script>
+  <script src="cart.js"></script>
+  <script src="p"></script>
+</body>
+</html>

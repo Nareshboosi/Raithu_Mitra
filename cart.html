@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Raithu Mitra</title>
+  <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-left">
+      <h1>👨‍🌾 Raithu Mitra</h1>
+    </div>
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart 🛒</a>
+      <a href="order_history.html">📦 Order History</a>
+      <a href="contact.html">Contact Support</a>
+      <a href="javascript:void(0)" id="logout">Logout</a>
+    </div>
+  </header>
+
+  <main class="cart-container" id="cartItems">
+    <!-- JS dynamically fills in here -->
+  </main>
+
+  <footer class="cart-footer">
+    <div class="total-section">
+      <h2 id="cartTotal">Total: ₹0.00</h2>
+      <button id="buyAllBtn" class="buy-all-btn">Buy Products</button>
+    </div>
+  </footer>
+
+  <div id="paymentPopup" class="popup">
+    <div class="popup-content">
+      <h3>Select Payment Method</h3>
+      <label><input type="radio" name="payment" value="cod" checked> Cash on Delivery</label><br>
+      <label><input type="radio" name="payment" value="upi"> UPI</label><br><br>
+      <button id="confirmPayment">Proceed to Payment</button>
+      <button id="closePopup">Cancel</button>
+    </div>
+  </div>
+
+  <script src="cart.js"></script>
+   <script src="auth.js"></script>
+</body>
+</html>

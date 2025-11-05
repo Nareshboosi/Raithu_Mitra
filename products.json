@@ -1,0 +1,2762 @@
+[
+  {
+    "id": 1,
+    "name": "Growth Enhancer - Pack of 10",
+    "price": 3524.65,
+    "rating": 4.6,
+    "type": "Crop Care",
+    "description": "Best seller among farmers for its reliability and ease of use. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://m.media-amazon.com/images/I/81GtzomhD5L._AC_UF350,350_QL80_.jpg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Greenhouse Kit (Pro)",
+    "price": 19328.23,
+    "rating": 3.8,
+    "type": "Equipment",
+    "description": "Provides consistent performance and helps increase crop yield. Highly effective in Indian climate and soil conditions.",
+    "image": "https://www.bobvila.com/wp-content/uploads/2023/03/The-Best-Greenhouse-Kit-Option-Eagle-Peak-Mini-Garden-Portable-Greenhouse.jpg?quality=85&w=768",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Root Vitalizer (XL)",
+    "price": 12946.52,
+    "rating": 4.0,
+    "type": "Crop Care",
+    "description": "Best seller among farmers for its reliability and ease of use. Highly effective in Indian climate and soil conditions.",
+    "image": "https://cdn.pixelbin.io/v2/plain-cake-860195/netmed/wrkr/products/assets/item/free/original/fchPhOTEEA-allen_arnica_plus_hair_root_vitalizer_pack_of_2_x_100_ml_1s_751752_0_0.jpg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Foliar Feed (XL)",
+    "price": 23234.01,
+    "rating": 3.5,
+    "type": "Crop Care",
+    "description": "Provides consistent performance and helps increase crop yield. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2022/10/PL/DC/DD/161856404/g5-foliar-bottle.jpg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Plant Care Spray (Eco)",
+    "price": 11254.02,
+    "rating": 4.0,
+    "type": "Crop Care",
+    "description": "Best seller among farmers for its reliability and ease of use. Improves root strength and enhances moisture retention.",
+    "image": "https://plantboost.in/cdn/shop/files/105.jpg?v=1752210586&width=1445",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Soil Conditioner - Pack of 25",
+    "price": 22378.11,
+    "rating": 4.4,
+    "type": "Crop Care",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "https://m.media-amazon.com/images/I/81tKaa4FPwL._AC_UF1000,1000_QL80_.jpg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Neem Oil Spray (Deluxe)",
+    "price": 2980.74,
+    "rating": 3.5,
+    "type": "Pesticides",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://images.meesho.com/images/products/61874349/fovda_512.webp?width=512",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "FungalClear Fungicide (XL)",
+    "price": 19957.71,
+    "rating": 4.5,
+    "type": "Pesticides",
+    "description": "Provides consistent performance and helps increase crop yield. Highly effective in Indian climate and soil conditions.",
+    "image": "https://agriplexindia.com/cdn/shop/products/Saaf_2.png?crop=center&height=645&v=1743242025&width=645",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Water Flow Regulator - Pack of 25",
+    "price": 11504.12,
+    "rating": 4.8,
+    "type": "Irrigation",
+    "description": "Best seller among farmers for its reliability and ease of use. Highly effective in Indian climate and soil conditions.",
+    "image": "https://m.media-amazon.com/images/I/71WxVkYpTwL.jpg",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Organic Wheat Seeds - Pack of 25",
+    "price": 3581.46,
+    "rating": 3.8,
+    "type": "Seeds",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/6/319119514/VM/KS/ZV/18936507/organic-wheat-seed.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "FungalClear Fungicide (Deluxe)",
+    "price": 21612.6,
+    "rating": 4.4,
+    "type": "Pesticides",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2024/9/452233550/HD/PO/FR/32781442/bayer-luna-experience-fungicide-500x500.jpg",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "BioGrow Fertilizer - Pack of 10",
+    "price": 8891.36,
+    "rating": 4.7,
+    "type": "Fertilizer",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://www.onestopgrowshop.co.uk/cdn/shop/files/bio-grow_group_image.png?v=1701855551",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Millet Seeds - Pack of 10",
+    "price": 21443.92,
+    "rating": 4.7,
+    "type": "Seeds",
+    "description": "Best seller among farmers for its reliability and ease of use. Improves root strength and enhances moisture retention.",
+    "image": "https://rukminim2.flixcart.com/image/480/640/xif0q/shopsy-plant-seed/y/b/4/100-sas426-punarva-original-imah6hfardhjt8j6.jpeg?q=90",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Millet Seeds - Pack of 25",
+    "price": 22934.06,
+    "rating": 4.1,
+    "type": "Seeds",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://eatanytime.in/cdn/shop/products/MilletBarsVarietyPack-818244.png?v=1704714109",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Calcium Green Fertilizer (Eco)",
+    "price": 21765.27,
+    "rating": 4.2,
+    "type": "Fertilizer",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://hfnlife.com/cdn/shop/products/c489472ed487136ce8a6f7e7f12524ea_1024x.jpg?v=1663671683",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Foliar Feed (Eco)",
+    "price": 12294.88,
+    "rating": 3.8,
+    "type": "Crop Care",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2022/7/SF/YL/FQ/50300258/organic-foliar-spray-foliar-feed-500x500.jpeg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Rice High-Yield Seeds (Deluxe)",
+    "price": 20054.78,
+    "rating": 3.8,
+    "type": "Seeds",
+    "description": "Recommended by agronomists for high productivity and sustainability. Highly effective in Indian climate and soil conditions.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/12/365185019/RM/IH/RI/30745236/03-gt-2525-500x500.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Bio-Pesticide (Pro)",
+    "price": 8088.89,
+    "rating": 4.9,
+    "type": "Organic",
+    "description": "Provides consistent performance and helps increase crop yield. Improves root strength and enhances moisture retention.",
+    "image": "https://img2.exportersindia.com/product_images/bc-full/2019/7/939134/grow-bio-attack-beauveria-bassiana-bio-pesticide-1563266508-4999975.jpeg",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "LeafGuard Spray - Pack of 10",
+    "price": 7171.65,
+    "rating": 4.1,
+    "type": "Pesticides",
+    "description": "Recommended by agronomists for high productivity and sustainability. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://5.imimg.com/data5/ANDROID/Default/2024/2/387011472/DM/OF/OV/114888776/product-jpeg-500x500.jpg",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Pruning Shears (Pro)",
+    "price": 9048.43,
+    "rating": 4.0,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://utkarshagro.com/cdn/shop/files/2_04daeeb2-c82f-4dfd-a722-0265273165eb.png?v=1713595224&width=1946",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Rice High-Yield Seeds - Pack of 25",
+    "price": 7524.39,
+    "rating": 4.7,
+    "type": "Seeds",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/10/349770498/KU/IM/YR/52406729/new-product.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Hybrid Maize Seeds - Pack of 25",
+    "price": 11907.15,
+    "rating": 4.5,
+    "type": "Seeds",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://images-eu.ssl-images-amazon.com/images/I/81PxXUa0H5L._AC_UL495_SR435,495_.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Mini Harvester - Pack of 5",
+    "price": 14025.38,
+    "rating": 4.7,
+    "type": "Equipment",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://www.balkarcombine.com/images/01%20(5).png",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Compost Bag (Eco)",
+    "price": 16872.23,
+    "rating": 4.4,
+    "type": "Organic",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://images.jdmagicbox.com/quickquotes/images_main/100-biodegradable-compostable-carry-bag-9-13-2215361835-wnahqo0t.jpg",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Triazophos Insecticide (Pro)",
+    "price": 20861.75,
+    "rating": 4.9,
+    "type": "Pesticides",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://image.made-in-china.com/202f0j00IufCLyUzvTck/Insecticide-Pesticide-Triazophos-85-Tc-Triazophos-40-Ec.webp",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Mini Harvester (Standard)",
+    "price": 23117.95,
+    "rating": 3.7,
+    "type": "Equipment",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://content.jdmagicbox.com/comp/barnala/a4/9999p1672.1672.180319142403.a9a4/catalogue/super-standard-agro-combine-handiaya-barnala-mini-harvester-manufacturers-ary59hbflo.jpg",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Organic Wheat Seeds (XL)",
+    "price": 6054.61,
+    "rating": 4.8,
+    "type": "Seeds",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://m.media-amazon.com/images/I/61qRGSp+p1L.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Organic Mulch - Pack of 5",
+    "price": 8081.43,
+    "rating": 4.7,
+    "type": "Organic",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://m.media-amazon.com/images/I/71w+5im1f8L._AC_UF1000,1000_QL80_.jpg",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Growth Enhancer - Pack of 25",
+    "price": 3096.31,
+    "rating": 4.6,
+    "type": "Crop Care",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "https://images-eu.ssl-images-amazon.com/images/I/71mjM46r1wL._AC_UL210_SR210,210_.jpg",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Bio-Pesticide (Deluxe)",
+    "price": 21699.32,
+    "rating": 3.6,
+    "type": "Organic",
+    "description": "Provides consistent performance and helps increase crop yield. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://agriplexindia.com/cdn/shop/products/Varsha_3.png?crop=center&height=645&v=1743242148&width=645",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 31,
+    "name": "LeafGuard Spray (Eco)",
+    "price": 8094.15,
+    "rating": 4.0,
+    "type": "Pesticides",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://m.media-amazon.com/images/I/61p+Xz-nlgL.jpg",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Foliar Feed (Deluxe)",
+    "price": 23133.33,
+    "rating": 4.5,
+    "type": "Crop Care",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2024/11/468449114/GO/BD/CY/4239449/deluxe-with-box.png",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 33,
+    "name": "CropShield Insecticide - Pack of 25",
+    "price": 17700.94,
+    "rating": 4.5,
+    "type": "Pesticides",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxATEhMSExMSFhAXFhASFRIYEhgVFhUVFhcWGBUSExUYHCggGhoxGxUVITEhJikrLi4uGB81ODMsNygtLisBCgoKDg0OGxAQGzclICU2Ny03Nzc3Ky01LS0yKzcuLS8tMC03LS8yMi8tLTUtKy8tMjU1LTYtLTUvNi0rLSs3L//AABEIAPcAzAMBIgACEQEDEQH/xAAbAAEAAgMBAQAAAAAAAAAAAAAABQYDBAcCAf/EAEgQAAIBAgQCBgYGBQgLAAAAAAABAgMRBBIhMUFRBQYTImFxBzKBkaGxFEJissHRI1JygpIWM1NUc5Oi0hUkJTRDY6PD4fDx/8QAGQEBAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QAMBEBAAIBAgMFBgYDAAAAAAAAAAECAxESBCExEyJBoeEUUVKxwfAFFWJxgZEjMmH/2gAMAwEAAhEDEQA/AO4gAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYrGU6avOcYrhd7+S4mB9KUsrmszgvrZWl/isBvAhP5U4S7Wd3WjVrW87szU+sOGbSU9Xolpd+SuBKgw0cTGSvHVc1Z/JnuFRPZgewAAAAAAAAAAAAAAAAAAAAAAAAABRemqyqVrTSlHM42kk160tEv3Y+4m6VSmqWWMIpq7ayrd3s/h8CrY6v8ApZ2TbjXkmkm3vLgvMkaWKnlu6VWKairypyinrPXVbWa94EK67z1G7vK6a/6cDZo4putSS2tJ/Aiq8pqVa1OTu6eW1tbQgnbXmmbXR0Kjq0pOnJRSndu2j4cQOi4acUndKzdtlxdtTRoOMZV8qUVGpNJR7v8AwqU+H2m37Wa0sbLI0qdWTzaZabe0t9OB8lWyrFOSlFSq1HHNFxuuxpK6utrxevgwLMD4j6AAAAAAAAAAAAAAAAAAAAAAADVxuMUF9rkBzzrPQmsXUy4iUIWjo+EtbtOLjpql+6eauGpKEZTx8qzs06TqpJeOkmyx1aUZSc3GOZu7eVXb5t8TLSooDmtPo+2n0qtJc+4378psw6Ji7XxldK6uk4RuuKvk0OlwpozRggKlg+j6Um3DpCdFaWgqyaVlvrJP4m/0Xga/bw/2hKrT17q1ebg3KU5q3hYsaTPn0eLabhF2aavFPVbPXiBJoHiE7nsAAAAAAAAAAAAAAAAAAAAAAx16mWLZXK0nOV2S/TM+4lzZG0ogZMPgJOObRLxNd6EzUrJU7J62S/MhqgGenIzwZHxmbNOoBvU5G9lTRFU5klh56AebOLuZ0zxUFF6fADIAAAAAAAAAAAAAAAAAAAAAjOm9o+f5GjTkj112puWGkk7O8df3onM50ZJ66+O5fiw7411UZc/Zzppq6ZOtHmadXEw/WXvOa4iOhC4uK5fAv9i/V5Mk/iE/D5+jrjxlP9Ze9HuHSFP9ZHFcq5I9qC5I77FHxeR+YT8Pn6O50MdTfEksPiY8/gzgOHir7L3E7hIq2x32H9Xk5+Yz8Pn6O1Oon/8AGe8O9/M4rVdttC/+jSpJ0a123aorXbdu6trlWXhezru1X4eL7S23TRcQAZGwAAAAAAAAAAAAAAAAAAET1kp5qTW19vO6sUFdGV29Kcmm2lK3de7dpbcH7i9da03Rst7rw+tEqeClWk2sPTzqLfaVM6p5pNd1Rk+WvP1nwZZXN2caR1UZKRaeaKx2DhCKlOM5JtxulaN1fRSfjGX8L5ERinFKp+iipKnCrC7crqVSnHV6fVnL3E7jOk6tu/QjFwqRlK8JODdOVTLBx2UU6klbjZakR0r1jxMZKP0PDXy6L6NK7hdtxSv6ibv5lVr3tzmZU6V10j5IOOLje7oQbSvKzdsvF+G6V/E28fGkppRipQabuozi4uN8670Ve1r8bcSQ6O6TxFSUqccJhY1suZQ+iKKlDi6sp1FljfK9E9UvJ5q8se6lOpLD4b9HCvWh2eV0qkLRVXN39XZx46o53689Z/uXNuse/wDhD0OjZTcXSjOWaU4qNru8IqUtvstM3MHsTnRvTEU5VHTpUlRjCbjCgqeadXJZdnOV21OC76vZK9tiS6LcaNOFGFOGJdqla9SEYuEWo5sib0Vknvdu+iN2PjttdL85+bPbhYnnE/fz96Hq9ENU6c5SalUvkgoNtpNptt2V7paK71T0Lh6PKGSnWV7/AKRctO6tHZsr3S+Pq16StQjCCqQeeDavLJJRVr/qp/wosPo6quVKq2799a/uoovny3/26SuwUx1yRtW0AFT0AAAAAAAAAAAAAAAAAAAQfW6tkoOXFbed1ZlG6N6Rodm6VftUlWjiIyptXbUcuVu6cdrprXyL11tpKVBpq6s5W55bNL3pHK6nrFVp0uoyzMSnqvWXKqEafaZI1KsqkJyz54uqqkFnlduVlu7Wfge6fWGhKqlnq2UsRVdStKKcc0WlRpu701+C9lYxS0WuujIqvJylZyjCOru20m97N2f5Epi0c1EZbap1dY6Xa0GpYrLTp1ISrPs3Wm5yi7SUsylFZeOuvhruUutOFz5qcJ9qqVaDrdlCEnKWXLeKeyavr7Fqyt1aWFekKrirq0nTm7puSstL3sov2tIw4ajh1llKrKE7tTtTlJKGq2S1fqvfRRfOw3S7vt05Ljh+tFJrNONSU+z6PjNuKtKeHrSqVG3fa0tHzJZdbMPNuznJPt5XdOSlDtINKnedWXFq6ilHTRIoCjDLF06qne91GMoqNuHeSvx4cCQpQ7ubZpq/j5naWjdG7oh21unitXWbpulWouEZVLudKoqbilGmo03Fwi146+0l/Rn/ADNb+0X3UUWnDPZR1k9EvludC9H9OMadWKd2pxzO91myq+Xw4ewnN5mZrHSEsOtskWlagAcbgAAAAAAAAAAAAAAAAAAQvWqrGNJSk7RTTfG+sdDl/ZNqTS2Upedvqrm/A6b1ut2Suk1daPa+aNr+BzjpTHzc5RjJxprNDKnZS17zaXMz5YtujRTl08UDOo73d99fIxVMdUjs1tl9WL0SsuHAkalrLg1pZ8fIiMUlq+F3Ylu5aMczzbsqOKfZKM4K+XEJperZOSdoxvxf2b6b6GxDA4tTlDPDuqEG7OzUpQtdqF73cdXrva+pWquFUtX/AO+RmjNLR6rbxO6u7o0TcsfWhOcLxupNS7qazJq7Tt9hG3gqsG0pwbhu4qVr6aa25lfws9beepN4NX042b9yu/kcnn1Q1mLJ36JCKjKE2trSlFRTejsry+HzLf1BilTrbX7RXtez7q1V18tDnSzzUfWb4LV2jvovI6D6OZPsaqfCol5d1aEsescpaMUx2kaQtwALGwAAAAAAAAAAAAAAAAAAFc68TtQT8Y/eiVbF4hxWaCqOTcnFqFOTScdNW1fTTmWbr9/u/tX3onNZuDkm03JKyea1kuWnMs7Kb07sazqz5L7bc21jsFKu3VqOu24pp9jFKz713llrv+BBY7DVIpOpCUVrurX8ub8CZq410o2gkpPVve3LV7v4EPjOk51NKkYSV7/WTWlu676fIx2m0TpopvsnnM80XWqX0tZfMxwi81tbWvf5W9xt18FKLtvqkmuN9rLfh8DJgMHmbzNpRtHRa3d7LXyOxaNOSvbaJ00Y6HJ+/wDE3+i6F3o5NmnQqNPWMX4NPmt9fDmWLo3Gvs5xUKaveatFrLZLNFa3tZbPx5k6xrMQjExonJUacErvJLKk5KrCnKKVvWgm3fbzvsWPqBHu4h3TvVvdSzbrXvPV+3U5zTxTW0Ycd4RlZ87STXvL/wCjSV6Vd6XdW+istYrZLY3ZOEjFTWJ6JcPm35IjRcgAZXpAAAAAAAAAAAAAAAAAAAq/pAlagvNfeicwqPX3nS/SM/8AV15r70DmVV6v2mnhJ79o/b6s/GR/jrP7/R66Td/bZ+8j+wv4LdvkuZJZ6fZ3m+/H1Ya96L+1ws+HmQmNxUpabR/VW3/kqrwV5vMdIYLZKxzlK4SSqJyS1zSsn+xLb2GWthZaZWoyllk3fS8dJJ+NmYur3qRf/Mf3JGTFpulK17qVX5JvUx37vETWvhMR7/8Aj06d7DE28Ylq4yrSztO7bd3JW00Stl47N89TeweWN5ZouOWezXGLVrb8Ss0yw4bompKKnT70OL9W3nc9f2HFWI5+ryJy2vaZiHlM6P6Mf5mt/aL7qKFT6KrtpZH+02lFc80tl7Tono8wc6dKrnS70001JSTWVappl3F2iccxqnwdLRliZhbAAeU9gAAAAAAAAAAAAAAAAAAFS9IsW6EUk277JX+tA5jXTT1TXmrHUuvk7U4ayWstYxzNaw4Wd1z02uUqWMs1+lp23tKOVtX4PMuT4F+C8UmZlRnrN4iseH39FXryI6pFvy57L3l/k4SV7RadtdGaNXDQb9SHL1E/wLcnHREd2Gen4fMzraeSIoYWDoOCbzb34OVr5Ut7WRnxdTLCNlK2aM72WrlfuL3EpRw1OLXcgrZpaRXFOK+b956VOF2ssWrJJZVa+zsuCseNat7WmZnrzetWKVrERHRCR6QVO8aVJJvvOUu97o7I+Z8TVsm6k1wWuVeS2RYaWBhu4xjHnkTb8EiXwdWMY2gtfFJJLy5noYeKvTrzY83B0ydJmPkrKpqhmhKU51Go3oxv2d90qj+tbkkXr0cVKkqdZ1E088bJxyq2VaRVtiIx+Ibkm5JOyulG8nbikvyLH1MfdnrJ97eUcr2XCy0L78TXJTTxU4+GtjvE+CyAAytYAAAAAAAAAAAAAAAAAAKl6Qp2hSfe3n6qu94cOJRfpKuk6i12jOGVvlxWvsOi9bqEKijCcYyWrs/NfkVb/QVLh2sP2a0mvdK5C0TKVZiEfC+V5svhluvga05cyZn1e0usRUXg+zb+4aUugZf079sI/hYjtlPdDRnV0089tvA+Rqtcfibn8nqr17eP92v857XVqr/Tx/u4/wCcRWXN0NVVXzfkSGDnwzZdNb2+B5h1bqf1l+ynD8WySw/VmPHEzXkoLhb+jY2yboR9XEd5LtLbd1K8vx8OBaupNS6n3pS8WrX0jsrLT2cyNj1cocXXn515xX+HKT3QGDp0m4wgo3vezbb8W3q2SisxLk2iYTgAJoAAAAAAAAAAAAAAAAAAArvWyeV03zUl7rfmQkMQWLrbg5VKOaCbnB58qV21tJJcXx9hz2PSceYFgnWME6yIv/SMXxPEsauYEl26MkcSiDli1zPixq5gWKniEblHEIrFLHLmbdPpCPMCzRxJvdD1c1Tyi38l+JUF0pHmW7qtRlkdWSazWUb/AKq+t5P8AJ0AAAAAAAAAAAAAAAAAAAAAIzpHq/hK7bq0KcpPedss3+/G0viSYAqVf0eYCXq9tD9ms39/MaUvRlh+GJxa85Un/wBtF6AFCfozp/1qv7Yw/IL0Z0/61W/gh+RfQBR4ejWhxxOK9nZL502bmH9H+Dj60q8/2qlvuKJbABE4Hq3g6VnCjC61UpXqNPmnNtolgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/9k=",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Greenhouse Kit (Eco)",
+    "price": 3348.85,
+    "rating": 4.6,
+    "type": "Equipment",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSfWqV-mlkglR1RZLBeuEKDBTu20yY7DET7buvdS3P4OQ-kOWaa1Ocm4kpqoyg0JZMK6Zwe9czq_b-C3arpKaGHwkap-vkKCNKvrKuLkDiixWJ5If3bVW-R",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 35,
+    "name": "BioGrow Fertilizer - Pack of 10",
+    "price": 22783.42,
+    "rating": 3.8,
+    "type": "Fertilizer",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT49lPjwT0tWUIVMT9JQffK9yadn6RhgD_N7A&s",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Eco Soil Booster - Pack of 10",
+    "price": 3857.66,
+    "rating": 4.4,
+    "type": "Organic",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "data:image/jpeg;base64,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",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 37,
+    "name": "BioGrow Fertilizer",
+    "price": 22739.19,
+    "rating": 4.3,
+    "type": "Fertilizer",
+    "description": "Recommended by agronomists for high productivity and sustainability. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://m.media-amazon.com/images/I/61d5uP55h5L.jpg",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Root Vitalizer (XL)",
+    "price": 17154.41,
+    "rating": 3.8,
+    "type": "Crop Care",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "https://www.jiomart.com/images/product/original/rv2hki1jri/allen-s-arnikaplus-hair-root-vitalizer-ayurvedic-100ml-x-3-legal-images-orv2hki1jri-p596930655-5-202301041823.jpg?im=Resize=(420,420)",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Triazophos Insecticide - Pack of 25",
+    "price": 7000.26,
+    "rating": 4.9,
+    "type": "Pesticides",
+    "description": "Provides consistent performance and helps increase crop yield. Improves root strength and enhances moisture retention.",
+    "image": "https://5.imimg.com/data5/TI/US/MY-43448501/triazophos-40-25-ec-500x500.jpg",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 40,
+    "name": "BioGrow Fertilizer (Eco)",
+    "price": 8846.54,
+    "rating": 3.8,
+    "type": "Fertilizer",
+    "description": "Provides consistent performance and helps increase crop yield. Improves root strength and enhances moisture retention.",
+    "image": "https://celgenbiotech.com/cdn/shop/files/8_33712955-7038-4614-9fae-d0b445fa9466.jpg?v=1715957158&width=1946",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Seaweed Extract - Pack of 5",
+    "price": 10498.47,
+    "rating": 4.4,
+    "type": "Fertilizer",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://m.media-amazon.com/images/I/71HDsmbsWSL._AC_UF1000,1000_QL80_.jpg",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Water Flow Regulator (Eco)",
+    "price": 3490.31,
+    "rating": 4.7,
+    "type": "Irrigation",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://www.shutterstock.com/image-photo/sprayer-regulatordistributor-pressure-regulator-trailer-260nw-2607119039.jpg",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Greenhouse Kit (Deluxe)",
+    "price": 9291.96,
+    "rating": 5.0,
+    "type": "Equipment",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR6tHdOvbgpvD-ymWBtWUuefevO1In-BxCAGzVI1vEJKGgj-FmcNmCG0tI19PLlwy42j3UBSsRdU1N9jtXp-LWT25gTL00B7OzGd66cWTsV",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Irrigation Pipe Set",
+    "price": 14432.39,
+    "rating": 4.8,
+    "type": "Irrigation",
+    "description": "Recommended by agronomists for high productivity and sustainability. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://agribegri.com/productimage/4da61c2e1472ec1dc080060b91f050dc-04-26-22-23-03-42.webp",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Eco Soil Booster (Pro)",
+    "price": 1654.71,
+    "rating": 4.1,
+    "type": "Organic",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "data:image/jpeg;base64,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",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 46,
+    "name": "NitroMax Fertilizer (XL)",
+    "price": 21947.84,
+    "rating": 4.5,
+    "type": "Fertilizer",
+    "description": "Provides consistent performance and helps increase crop yield. Boosts soil fertility and supports sustainable farming.",
+     "image": "https://5.imimg.com/data5/SELLER/Default/2022/4/XI/FQ/RO/12047351/vam-pack-dextrose-base-v-a-mycorhhiza--500x500.png",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 47,
+    "name": "FungalClear Fungicide - Pack of 5",
+    "price": 15257.69,
+    "rating": 4.5,
+    "type": "Pesticides",
+    "description": "Provides consistent performance and helps increase crop yield. Improves root strength and enhances moisture retention.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/9/342740638/QW/ZQ/LA/152363613/fungi-kill-unique-plant-protector-500x500.jpg",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Hand Tractor (Eco)",
+    "price": 5100.33,
+    "rating": 4.3,
+    "type": "Equipment",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://s.alicdn.com/@sc04/kf/H3782ea5d30e4471abe28bee8a66d11b0M/244170343/H3782ea5d30e4471abe28bee8a66d11b0M.jpg",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Pruning Shears",
+    "price": 695.63,
+    "rating": 4.0,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://i.etsystatic.com/55759077/r/il/d7fbda/6614891883/il_fullxfull.6614891883_45ej.jpg",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Millet Seeds (Standard)",
+    "price": 8195.78,
+    "rating": 4.6,
+    "type": "Seeds",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSfaI10CfAtH2V9dSqtbEP4rhrAzC3Ss3jycCLqkvquQ1XShorhs9yWFBqss4DGxgTl_CBocaOSvY8zP1SR2oSldvFishVdm8LslfLhM0dekdmShpn2-Pd5_w",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Hybrid Maize Seeds (XL)",
+    "price": 19898.11,
+    "rating": 4.9,
+    "type": "Seeds",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQg_XkUXgZBRSqYC4YsP8XNCPMt8lP3um_LfFuZDX6o-hcI06uA2KTQ9wbnrVWkeS8fem2DkTfDwfd95WugKVRpOVMWLKL7dw",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 52,
+    "name": "NitroMax Fertilizer - Pack of 25",
+    "price": 9846.76,
+    "rating": 4.8,
+    "type": "Fertilizer",
+    "description": "Recommended by agronomists for high productivity and sustainability. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2022/4/LS/XF/ML/12047351/nitromax-dextrose-base-azetobactor-.png",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Mini Harvester (XL)",
+    "price": 2516.15,
+    "rating": 4.1,
+    "type": "Equipment",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "data:image/jpeg;base64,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",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 54,
+    "name": "FungalClear Fungicide - Pack of 10",
+    "price": 2419.71,
+    "rating": 5.0,
+    "type": "Pesticides",
+    "description": "Best seller among farmers for its reliability and ease of use. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSm9F3vH3DjNXmRDXTVJzrG-0e52SY-0-pmBr5dzkEFdk3DhP1SraZy9pint_tuiDwxjNKMjNDrcwR43PrYcc1qUN6h9UK7OrJptU1-Qq1c",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Pruning Shears (Deluxe)",
+    "price": 16003.29,
+    "rating": 4.7,
+    "type": "Tools",
+    "description": "Recommended by agronomists for high productivity and sustainability. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT-qx4uHFHgIt2ffHTKWOPktmCNpsLAfSZZMnXdGUCIGN6k0-1LeJf1jSgx3pGOV0QVAkbiS9rwjsAGriH_fl-q8qi_DI9l6J7xxj6gmkuP",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Root Vitalizer (Standard)",
+    "price": 3224.35,
+    "rating": 3.8,
+    "type": "Crop Care",
+    "description": "Provides consistent performance and helps increase crop yield. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQSb1jTFD5AmanppTh-3rfWo_JJ9ENY02Z-E1O7E1sq9S-a-BSIVUCDCcIiicDqwHaVpLKapl8q6nBPFpN7j04qhUnepETlapUt-2GzAj6ugngRCXNr1FgBYA",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Field Hoe (Pro)",
+    "price": 15931.38,
+    "rating": 3.9,
+    "type": "Tools",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSdXBQK6UKQW8_SJLXmtE4J1gpLcriMq2P88BbrddcqqYciFRjhuKGtjqNlYPsOcJwtw2IjWjbMZEwT4bwbGYikP_WQ1tSKLf6qnPUKjFjYKXQS7OkfCjBTzA",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Growth Enhancer - Pack of 5",
+    "price": 10811.42,
+    "rating": 4.4,
+    "type": "Crop Care",
+    "description": "Best seller among farmers for its reliability and ease of use. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSvtvk5kBblPKNGvVnYipg33SLcb3dLdlOVO9DsaM-uG9bZ9Nvi30GVJ94ml6CSz2i8oFVCp7L0W-EKsgvw_Zi3dw7dJuQ8PUelFepc9sVP",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 59,
+    "name": "NPK Super Boost (Pro)",
+    "price": 10787.85,
+    "rating": 3.6,
+    "type": "Fertilizer",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRL6FRiFMa_fuHtpFs9uAmSVgYrPvao6tzMQPGW2mdw0FaYVwf7FI8loIod8FZpLIiUbcDccGHl3B-SGtRObe_hIWiBTSNyZfOBytlIhDCsnfHduicIzT9i",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Organic Wheat Seeds - Pack of 25",
+    "price": 23878.59,
+    "rating": 4.7,
+    "type": "Seeds",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTUMsSt4YQptjBwtFg0i0ckBAKUK8tORlZ2_ECHvq9fdq-S2i5W6U95-tyAShtVSeGc7jisOXdLIKQ8u_las1pDs-dgW6bC6GeLl5ix0KE",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Drip Irrigation Kit - Pack of 5",
+    "price": 8492.78,
+    "rating": 5.0,
+    "type": "Irrigation",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR7Ai8C_WE7SoZ14qQ8bbkJF2rod_OVl9T-L8aO6HnCVJtqOYfOW_tshZD--ZTvcDiQTluPItqmtY1hKqYwNpnWpJabSUL9evxH9NNfDgRm5uoM_WjyNnol7Q",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Pruning Shears (XL)",
+    "price": 16612.28,
+    "rating": 4.6,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT37_V25Em_LCtbXWQztcvUXjQ6hVtCT9QRu-MlkfsjNe1IV9Yf2AMODmVYIk_0zOT2a4-sbicRXugoV86tBHRDNNRmc9wUTn3Z2-GHx-1yE-OSDrVAQjm0Fw",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Calcium Green Fertilizer - Pack of 25",
+    "price": 22183.26,
+    "rating": 5.0,
+    "type": "Fertilizer",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2023/6/319202757/XE/JN/NI/119700327/packaging-full-1024x975.jpg",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Soybean Seeds (Pro)",
+    "price": 7294.38,
+    "rating": 4.1,
+    "type": "Seeds",
+    "description": "Provides consistent performance and helps increase crop yield. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRIwl9lz5hBgAovO0unaWODSpJm2xVP8CnNXa_S7iVLqomj136xUGW1pWa-q3s5WvpFdn0wtee0OwUJWi-CImp27_CKMa84UY-mTL1HfqwVmeWDZ91AwHBB",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Triazophos Insecticide (Deluxe)",
+    "price": 10565.51,
+    "rating": 4.3,
+    "type": "Pesticides",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQqS1k0EDrestIr3i40LfOJPsheIEviA6swTGv-B9rmlpNG3XzJSHhLCWQ4SwvC84pYy3ePHTiYBaLaU9J8MaiHYMfoGqDwAv7Z5N4yjkTW",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Seaweed Extract - Pack of 5",
+    "price": 15938.67,
+    "rating": 3.9,
+    "type": "Fertilizer",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQY_LZunmc0FaS5QMWo1DVFPdKOycmppcGM61txcaIsaGYQuXRdk7NGkXtzMZf3LLMs9hqyg7H2QJC6DDvZQbEbDywIooQ4d_2lKm5GxSAUzOHpT8ECFJLs",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Field Hoe - Pack of 10",
+    "price": 4679.78,
+    "rating": 4.2,
+    "type": "Tools",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS6t_KOaFXj8EW0O06vfUo4x7cCeJKigCfuoSLt-qFTZ3mFXtm5JKIWdHJylysrhtHJC6oMQfpA1uDclODfSDJ_uRijOgWntk0T8871AqaW",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Hybrid Maize Seeds (Pro)",
+    "price": 22891.94,
+    "rating": 4.8,
+    "type": "Seeds",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Highly effective in Indian climate and soil conditions.",
+    "image": "https://5.imimg.com/data5/SELLER/Default/2024/3/405599916/QK/ED/SS/94238648/hybrid-maize-seeds.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Seed Drill",
+    "price": 21720.41,
+    "rating": 4.0,
+    "type": "Equipment",
+    "description": "Recommended by agronomists for high productivity and sustainability. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTPY3UFfrXVGcyppZnQW7Y5fH8XRNc5euHZoV-YqmHBxs0eCNPYh3GcdV3yL5NDsBprXfmI6C_B0E319_dBO-Ed2RppxuFBRoShms-HHKYZbScyE_xk05VV",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Root Vitalizer (Pro)",
+    "price": 21774.65,
+    "rating": 4.9,
+    "type": "Crop Care",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSben_hI7W2n-1_iCb6pA9HmonFrFhfp3eEKvxY7oHsp2ZL7R9PR6zPeK83EBZEdECZr_p8_hwgFvp41IfDgWKKNdT1IEU0qeQ5MP7Nif7X",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Irrigation Pipe Set (Pro)",
+    "price": 22793.59,
+    "rating": 3.9,
+    "type": "Irrigation",
+    "description": "Provides consistent performance and helps increase crop yield. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRpAX_45DNOM1rK1bBXMvR3nnZel3yLWIA_8cUEh9F1eDj083n6VT0QxHLd4D8PB3mT0euXFDdmxLOY4O2fMrnlqnqqP3W3hFlti0xMJ2E",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Organic Mulch",
+    "price": 16548.64,
+    "rating": 3.6,
+    "type": "Organic",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSEv94h0UPsA8Pgxlo5hnPNZipI6bxDPtRID9fdTTpVlUvPvjw2Dzyh7YXENSlxHzUaSgJ7EUmXYzR-wvplvFf4_cMPXbXSokD6Nsi7ByIReqy27L8Df_sRqyI",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Seed Drill - Pack of 25",
+    "price": 24032.4,
+    "rating": 3.7,
+    "type": "Equipment",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSpad8V_yA4wHDmxX8YmuN0qBi3xbDJ6ayQKnQbn2HI3Vah_OYW9Mucj_jCXz2ZxFrzR-65gwokKDSYIKnGOPti4SzWWcltcg",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Organic Mulch - Pack of 5",
+    "price": 22826.83,
+    "rating": 4.4,
+    "type": "Organic",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTwn4sRPg8PJXFNhtDl7vNCvTURMwEuS1JoE0bo5YmXFiHH-Xw7e8qqhNloJhttQDyjfF_ZPeXS437Z-vGNrwtFGb8dNtja_mpOtvtqmImI",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Neem Oil Spray (Deluxe)",
+    "price": 15202.26,
+    "rating": 4.3,
+    "type": "Pesticides",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTOA-IUa8YYUmt71GKJTN39kf5ZQ_0mfDf3l6WhD30lTiNPglgOGVnDLKSkwv-YfKP1kmAq150lINdb-9BcmYv2MoObKvUbijI8SwvX6UEI",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Triazophos Insecticide",
+    "price": 4793.88,
+    "rating": 4.2,
+    "type": "Pesticides",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSe49XXXdpon-tVOh7kP_XlOijnW7F_YBS0l2CVHNIZ8-IGgeyOVlLOwx40sTDq6x0bI5A6ai0F_YY9ZJqyNCW_NiGucHhLBoEfh_0-Ohn0vYPahRUzKX9W",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 77,
+    "name": "BioGrow Fertilizer (Eco)",
+    "price": 6901.53,
+    "rating": 4.0,
+    "type": "Fertilizer",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSQPJMQOVj9ckp3WNqBGcg2pz2v141IulCAu8YhD3lDnE2dLDklB3cDr64nMzDj0NQme4qeprClbWwHOz3k6DfqAp-PfTPYBPyCLsbOqhM",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Pruning Shears (XL)",
+    "price": 23619.88,
+    "rating": 5.0,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS00Fmg0V8G8VRsvOLh0u5_eX-D8FlmBlc7TqafZvqtFhVEHPysEyT2Swx3yuSr-fSr9Kz-IkxjPG4XeN6-NRf66V7xZn9vRrXRvig8GOqxnoyF2H3jtXvhkQ",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 79,
+    "name": "Millet Seeds (Eco)",
+    "price": 9494.93,
+    "rating": 4.6,
+    "type": "Seeds",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR8JrGof7clPF0-oD9-NDF5EO0BaA_EA7RD9ay0Q08fNYe4S4b7aiZd5wNGMYXaJC-Up60IshVmFVDd370ydd1qxMZ-zUq3juKsYZqTwJs",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Pruning Shears (Deluxe)",
+    "price": 11987.66,
+    "rating": 4.2,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT0lXaHc8s8iR1BZUA16TvVYjpFWPquFrbaht51VxHwd1_dIAmD7HRQaJ320s5GDU1_dUsA__zXVxrFOdRMdOvWpNxzXcJuTTxjs3AlNTo5",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Water Flow Regulator",
+    "price": 19530.39,
+    "rating": 4.7,
+    "type": "Irrigation",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS5hgSKfcE1TLksQ3G8hdFLvHGEzEm7kn807qY61-p4NQ-CO70xH5dtHa6vnBMuCBYmzylKoz6ZG2zNy7a5zqmppKdu5JK7oWECeE-30Uqhdyu9rsy5-UwN0Q",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Seed Drill - Pack of 5",
+    "price": 10180.48,
+    "rating": 4.1,
+    "type": "Equipment",
+    "description": "Best seller among farmers for its reliability and ease of use. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSv97hSZLpUUnYRYwcAo7Bw0-LFGs7JwSXQaALiD6hO7jyjkApbTLq_EUQvNKU7EpvH6Qj7eVrh-h6FDiHU0MbM0fQpc1i8Hd_4VouseoJ8bs7ukIibvPBREg",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Greenhouse Kit (Deluxe)",
+    "price": 2376.63,
+    "rating": 4.1,
+    "type": "Equipment",
+    "description": "Best seller among farmers for its reliability and ease of use. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTUGPOix7yNXEnDPaXhGZQbWy2B2zj2ch8K7NiC_-9B1eLp4x5ucwYPmndzdc5GBAZ8wuXRYQYhwyU8QXVyTFT2Vn6VMSGhGesdU1M5QCVH",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Hand Tractor (Standard)",
+    "price": 18656.18,
+    "rating": 3.5,
+    "type": "Equipment",
+    "description": "Recommended by agronomists for high productivity and sustainability. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRun8TpLoWgW0knJwPbJ0KCVE_kHLdyS66M3sxrZcQiuG9rMcqG3lf2r4KJ_KZtXezTYiNnuU3sJlV8gpHDBezvNZlMu68L7LwFAk342abyWANEumrBaMD6tQ",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Mini Harvester",
+    "price": 6768.43,
+    "rating": 4.8,
+    "type": "Equipment",
+    "description": "Provides consistent performance and helps increase crop yield. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTSoAo0AYX6u5vrBCmpHOMVYTtdxmytm0z5kXT3Wc1_fwu04afuH1-qrHOOTcCiFw23cRGIYUkMSgCY5cwc-A0zPHZvlldgHrcT5KORa-I",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Garden Gloves (Pro)",
+    "price": 10907.12,
+    "rating": 4.7,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ6NBxLAwdYAQeMnZz4UMgMoFI741wWerxfuXrRuBuj5RwOrX6jeRg6jssg9P6lQTUMyrj_KH-urbGKprm-AqMh7cWorb8ywI8t-nCM-vY6UUIX-Wl6cws",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Irrigation Pipe Set",
+    "price": 7144.19,
+    "rating": 4.5,
+    "type": "Irrigation",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQy-1dVfSno5OuvMU0Mz-XIWNKRskbQTeQddXC3zYb3zawKnNe-16jLNDqGeAmaRBKWgtvcD6wfguBPvy7LQZrEaWUL2AM6XwQJz91FYHhe",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Calcium Green Fertilizer - Pack of 10",
+    "price": 10435.81,
+    "rating": 4.1,
+    "type": "Fertilizer",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSQO67C5MqolbtlR-oVG1li7UX6-MomJGwfqVtARfuerPBJEInOyrg5G4nQdmIT2uAv7rbEJdUV1xW8cLCCV6qNoy6kGjr-6QAhPbiyPCQNSn9Bz5F9Xnabjw",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Hybrid Maize Seeds - Pack of 5",
+    "price": 11344.49,
+    "rating": 4.7,
+    "type": "Seeds",
+    "description": "Best seller among farmers for its reliability and ease of use. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTYZgJSRkwIg9kISnWkKZG3zLQf10repNz0KzYMv7Rl0J0ctul0uqG4ymwSkfyWRFGzUeGCr46fYS2WcmiWQyRshV0AQHlriPOO85MNWCA",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Bio-Pesticide - Pack of 5",
+    "price": 13076.52,
+    "rating": 3.6,
+    "type": "Organic",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSOppBH93-g9J7VCvGY7RTL3RUdSrwqfz-t1P8zXn5bGjpAg-xBk_S8h70tq5HfDsF3ainft5l8S6_M1FXCpoehwyu5tHcon_yuttv-RTo",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Rice High-Yield Seeds - Pack of 25",
+    "price": 15139.24,
+    "rating": 4.4,
+    "type": "Seeds",
+    "description": "Provides consistent performance and helps increase crop yield. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR-olEH8TrKGn830FRPwX-batLDxB6KVeuwSjnQmMw-CAHrQixzdjzBG2fZHv6a4TLS2aPgFw4ZsG_5UvMhdrFuT0zP87SQjC5I2zYY77GK",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Organic Mulch (XL)",
+    "price": 20915.45,
+    "rating": 4.9,
+    "type": "Organic",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTgrXfkCwr9nSj90YCmfrWUhYEsibSwQY62C_DZHnZu-3M5A4w9WT-JueS33JBO0tEkGRVw4ecWCnC2b5tjHndTX4pGlOyn32mBLI5x4qt0ZGZezts-xD7bIA",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Triazophos Insecticide (XL)",
+    "price": 24923.04,
+    "rating": 4.0,
+    "type": "Pesticides",
+    "description": "Best seller among farmers for its reliability and ease of use. Highly effective in Indian climate and soil conditions.",
+    "image": "https://image.made-in-china.com/365f3j00vnMCaORqwskK/Insecticide-Pesticide-Triazophos-85-Tc-Triazophos-40-Ec.webp",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 94,
+    "name": "Plant Care Spray (Eco)",
+    "price": 1339.95,
+    "rating": 4.5,
+    "type": "Crop Care",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRo2wIh5cJOYimT1KJ1KXuUYAuV2kqhfFiO2G5Q_X4PeWQi9UfY9I8bBDdjMfEIVIYuY31sUWI1Y3equzk_HsYL9Ftvhbq5az3UXRa7GXI",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 95,
+    "name": "Neem Oil Spray (Deluxe)",
+    "price": 10771.38,
+    "rating": 5.0,
+    "type": "Pesticides",
+    "description": "Provides consistent performance and helps increase crop yield. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRFmXYLnOTywu_qrsmr3XUOyWlexlngjpkpbbBU6sYyQ3LQd721CQfEf4UHSjtPMFwdJp_xsHmSBXEvgDBqp67T1uJJkVi19h5SzYKJ9Ma1h_q-13lPq_INqQ",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 96,
+    "name": "Hybrid Maize Seeds - Pack of 10",
+    "price": 21612.87,
+    "rating": 4.8,
+    "type": "Seeds",
+    "description": "Recommended by agronomists for high productivity and sustainability. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQDZ0mDz8u0Y8p7gr_ZEiviccccDgrjKjXfZ47_mWJF5Iiena3mpL4-4jikA0Wqnog4EXZxaHboxOXB5MntxisYaLnjDGPI5QCYt5kfoWO4Hpl0JDRcIuFg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 97,
+    "name": "Soil Conditioner (XL)",
+    "price": 20203.92,
+    "rating": 4.6,
+    "type": "Crop Care",
+    "description": "Recommended by agronomists for high productivity and sustainability. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSB0Bm5Tro32XPmiPDoxZDwGfoqNzx2lz7mB75UUAYFnIURsoY8J80_SHfFVNTKpjdr7JuZ4eIABfkjWeTyGkX3Xrbd7RLHG1nqRT7TJ4EV04A2E46oz60h",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 98,
+    "name": "Wheelbarrow - Pack of 10",
+    "price": 10851.07,
+    "rating": 4.5,
+    "type": "Tools",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT-CM-hGjSX-oD7d0PLXWZuXjvK4ID3OtKujfBIwidNTdi8Ed4iJs9sBiULuK_7Rd0VKNLXBgZg3gMgsTv2bJ8ntrw1kL5kg7PL3_-S5ur57hfr0GmOwmJM1w",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 99,
+    "name": "NitroMax Fertilizer (Eco)",
+    "price": 1055.78,
+    "rating": 3.8,
+    "type": "Fertilizer",
+    "description": "Provides consistent performance and helps increase crop yield. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS2ofRP9F4bwX5GDzsscHL2t7hvdTPOkHRA3hzlp5uzg1gtazebf1NWtKOHS_S08iasMhnSdjhLYhNXrUiW6nxgt2PAmKsyWFJfa1vIsDqd",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 100,
+    "name": "Vermicompost Pack (Pro)",
+    "price": 9245.34,
+    "rating": 3.7,
+    "type": "Organic",
+    "description": "Best seller among farmers for its reliability and ease of use. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR6tmPKp51ddM4UddHnERV1_hGm9dSkSrxH9I7yu-lpEgc9qtf9kEikIO-UOCFDqkLuZJgCylnIsjXVqRtGMHWQ-KLGGpWZDfsSA1N_G0uyQTUlqJxI9LhX9hg",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Hybrid Maize Seeds - Pack of 10",
+    "price": 14403.13,
+    "rating": 4.4,
+    "type": "Seeds",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRZp_5KpDkPi3mI5nJqaxDpY18E6crYrAsdvC28smQIM_mC8vSyT6N0zIyDjw7oriYHhwGli2O_5EJFBA-JmFdJD4sQkRwkWmbJjedSRJ7nakOzGSo4yaZO",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 102,
+    "name": "Greenhouse Kit (XL)",
+    "price": 17098.45,
+    "rating": 4.5,
+    "type": "Equipment",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS70s2JkHbCkz-OfojcbOUbsHkzI75fOuwJzblT9faJ080NXbHlav0O0Afnhl7ijbhDaqnevnwgcS-_81VYHX7vYVpXyqsAHaR1PX2j0I5_",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 103,
+    "name": "Millet Seeds - Pack of 10",
+    "price": 9542.44,
+    "rating": 4.7,
+    "type": "Seeds",
+    "description": "Best seller among farmers for its reliability and ease of use. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcScwIFojQJwxSS6QCPZFdHCnnopmKw_sLojnRXtmFU6jyqKiWt5_XSgS5fGSFulVs7Vc1fHQ4E9F89O3Q3XCdy0DKH4lVpBoz6h707-zWnfiHFzRLLzfYdx",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 104,
+    "name": "CropShield Insecticide - Pack of 25",
+    "price": 17334.52,
+    "rating": 3.6,
+    "type": "Pesticides",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTaeu6NonXY2LlAXYQ3V1MEJJVu1h9G1eCdHrVUkO7cQHK81PuQvSw73bHBLgZqdH2jCrjXpZIukxprxkNTy-wQ_M9ysIfRQNQw92JnLH5UzyE-yCXpwFMvXQ",
+    "caution": [
+      "Handle with care.",
+      "Store properly after use.",
+      "Keep away from children.",
+      "Avoid misuse.",
+      "Read instructions before use."
+    ],
+    "usage": [
+      "Follow the given manual instructions carefully.",
+      "Use as per crop requirement.",
+      "Maintain proper hygiene.",
+      "Apply during suitable conditions.",
+      "Store in dry, safe area."
+    ]
+  },
+  {
+    "id": 105,
+    "name": "Vermicompost Pack (Eco)",
+    "price": 5908.73,
+    "rating": 4.2,
+    "type": "Organic",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQzl7VfYCl-v_FizKN3Z6sPw3d55LuaHTuFY44Cq98JC2BrGMY3BLLEgu3d5-6guAI5nvHyJdfLdraMX8vKsiFh-zcSK4UqtYIfHmwo_d-q8tcxjO4vNIu5jg",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Calcium Green Fertilizer (XL)",
+    "price": 5328.02,
+    "rating": 3.8,
+    "type": "Fertilizer",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Highly effective in Indian climate and soil conditions.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBxEyroJ3E2WkpaxMEPlOzgM_O1GDDMMf-NtOrPOBO6Gj3Di9AQwKCOfOhmnRiQu2zrNh1IRA8893trZXRoi_vxwJ-WVy6Sh7RpmUF4Q-KkkCpJdmyWyinfA",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Rice High-Yield Seeds (Eco)",
+    "price": 21064.33,
+    "rating": 3.7,
+    "type": "Seeds",
+    "description": "Best seller among farmers for its reliability and ease of use. Improves root strength and enhances moisture retention.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQK9u9YAQ1WTr8LaWs0hL5p7z-QcMKwJDAwuuMKUQyM3rvig-rWUuGTMU05DuXLmHl9qAXXtnQEDG65jnTp_w5lSaESCoHv4YPhic_3zKc",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 108,
+    "name": "Submersible Pump (Standard)",
+    "price": 4800.32,
+    "rating": 4.8,
+    "type": "Irrigation",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSt4g1WvMZ_-lRg07Tu3EnM2WobVyVbqDtbr56zl1bvNK5T6BTnZleqotxMMROQQmQVAVS2C6W67uKlV0dAOcbtmYzBstJenHbsnuW3iMB_",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 109,
+    "name": "Millet Seeds - Pack of 25",
+    "price": 3210.22,
+    "rating": 4.5,
+    "type": "Seeds",
+    "description": "Recommended by agronomists for high productivity and sustainability. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSX0F-d7cTvWMibJCK0RgnrjdT-3jLYVQqupRMLOAMrYuzJ6bK9N5v1eUM3B2GWeP9LtgSJPXoUGFWvjPCYrH0SlRo_Lw1NXOvhudYca6tt",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 110,
+    "name": "Plant Care Spray - Pack of 5",
+    "price": 19795.62,
+    "rating": 4.2,
+    "type": "Crop Care",
+    "description": "Provides consistent performance and helps increase crop yield. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS3PJHACM8QlsVw9LchRo2fewdh1oaiTHUgVn2Qgsz2r7GakbM9BsBFSj2dQ-HWI5KSqWCMhYYcu8sYNlm_zP98aJPWDdYM7zo07DZ5hhY",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Soil Conditioner - Pack of 10",
+    "price": 4317.69,
+    "rating": 4.6,
+    "type": "Crop Care",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTmdHvN-HsYZn5U8z74EDS3E8LR-fZyz0phfn6vLpd-9yt_Z8WJTqD8ruId9DcYbcXRXUBrqyPYDMVhcFDUtdXQhWZtsiEPO8vsKuZeXHuX",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 112,
+    "name": "Greenhouse Kit (Deluxe)",
+    "price": 19764.29,
+    "rating": 3.5,
+    "type": "Equipment",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSOAVD9aEn8HiUTJtqhWRXPjMcUrr18rjKpHbEru-3tb8dM81lAOTVAqN2be3W6nIxNhJroyFMqM2V2OWaN781U-BDKG7coEzSemRPnBMqCYeUN_EHf7QmS",
+    "caution": [
+      "Read the user manual before operating the equipment.",
+      "Keep hands and clothing away from moving parts.",
+      "Turn off the machine before cleaning or maintenance.",
+      "Wear protective gear while using heavy tools.",
+      "Keep out of reach of children."
+    ],
+    "usage": [
+      "Assemble equipment properly before use.",
+      "Lubricate parts regularly to ensure smooth operation.",
+      "Clean after every use to prevent rust formation.",
+      "Use on flat surfaces for better stability.",
+      "Store in a dry area when not in use."
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Submersible Pump (Pro)",
+    "price": 23054.18,
+    "rating": 4.7,
+    "type": "Irrigation",
+    "description": "Recommended by agronomists for high productivity and sustainability. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRw9ZQzBQsFZZcxOGQnglJ5hwXVMPjmJHm4SoqUbWRep9o5FU5ZlBHqujrOB_Ez0vqfAy_QaywI3fAL3rVh1EGxKtBA9YNkCnYcvxip5cqi59OrEvnLc_nQhQ",
+    "caution": [
+      "Do not operate the system under high pressure without checks.",
+      "Keep electrical components dry and safe.",
+      "Inspect pipes and joints regularly for leaks.",
+      "Avoid standing near high-pressure nozzles.",
+      "Turn off power before maintenance."
+    ],
+    "usage": [
+      "Install pipes securely to avoid leakage.",
+      "Use appropriate filters to prevent clogging.",
+      "Adjust flow rate as per crop water requirement.",
+      "Clean sprinkler heads weekly for uniform watering.",
+      "Operate during early morning or late evening hours."
+    ]
+  },
+  {
+    "id": 114,
+    "name": "Field Hoe - Pack of 10",
+    "price": 17532.79,
+    "rating": 4.1,
+    "type": "Tools",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcT-43-DOJu4X0WI-NBXOru7U8VJS2BFsCSvhrmE3-_HN1zrZE62qeFv5PyJETGq3OfQ9TpKHDckwLThmXypwa77PCPQPlYM4IfT9LxyMLpO",
+    "caution": [
+      "Handle with care to avoid injury.",
+      "Keep sharp tools away from children.",
+      "Do not use damaged handles or blades.",
+      "Wear gloves to prevent cuts or blisters.",
+      "Clean tools after use to avoid rust."
+    ],
+    "usage": [
+      "Use the tool for its intended purpose only.",
+      "Clean after every use and oil metal parts.",
+      "Store in a dry, safe place after work.",
+      "Inspect regularly for any wear or damage.",
+      "Ensure proper grip before applying pressure."
+    ]
+  },
+  {
+    "id": 115,
+    "name": "Eco Soil Booster (Standard)",
+    "price": 14609.68,
+    "rating": 4.8,
+    "type": "Organic",
+    "description": "Best seller among farmers for its reliability and ease of use. Easy to apply and offers visible results in just a few weeks.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRmNs-esRYUHyeQ9AUYSVINWf8M8wO-tn_atjhWaY1AMYNWSvJwgcyNklWi1blUPqc2eIT9jHwJFvQ5eOiUhxiZONCgVpfIEeklYSstwGhq",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Growth Enhancer (XL)",
+    "price": 7730.18,
+    "rating": 4.1,
+    "type": "Crop Care",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQHcKci9BbEx4YWsBzpZg61v1mUdRvRdmRYkQl_kb8JMYOUeyk2gGiMtgIChmwizLJ0j1xLeX6LSr-Vw19RGbLiMRMyOQSsWFvMvZ5ZkfQ",
+    "caution": [
+      "Use only the recommended concentration for foliar spray.",
+      "Avoid contact with eyes and mouth.",
+      "Do not mix with strong acidic or alkaline solutions.",
+      "Wash hands thoroughly after handling.",
+      "Dispose of empty containers safely."
+    ],
+    "usage": [
+      "Spray evenly using a clean sprayer for uniform absorption.",
+      "Apply during early growth stages for better plant vigor.",
+      "Use once every 7–10 days depending on crop type.",
+      "Combine with micronutrients for improved leaf health.",
+      "Store away from sunlight and heat sources."
+    ]
+  },
+  {
+    "id": 117,
+    "name": "Rice High-Yield Seeds (Pro)",
+    "price": 24086.9,
+    "rating": 3.9,
+    "type": "Seeds",
+    "description": "Recommended by agronomists for high productivity and sustainability. Highly effective in Indian climate and soil conditions.",
+    "image": "https://tiimg.tistatic.com/fp/2/008/348/bsk-brand-pr124-paddy-seed-406.jpg",
+    "caution": [
+      "Store seeds in a cool, dry place away from direct sunlight.",
+      "Do not mix treated seeds with untreated grains.",
+      "Keep out of reach of children and animals.",
+      "Avoid contact with moisture before sowing to maintain germination quality.",
+      "Use gloves while handling treated seeds."
+    ],
+    "usage": [
+      "Sow seeds 2–3 cm deep in moist soil for best germination results.",
+      "Water regularly but avoid overwatering.",
+      "Ensure proper spacing for optimal plant growth.",
+      "Apply organic compost after 10 days for better yield.",
+      "Use in well-drained soil for maximum productivity."
+    ]
+  },
+  {
+    "id": 118,
+    "name": "Compost Bag (Standard)",
+    "price": 7059.06,
+    "rating": 4.0,
+    "type": "Organic",
+    "description": "Made from eco-friendly materials ensuring long-term soil health. Boosts soil fertility and supports sustainable farming.",
+    "image": "https://bharatcompostables.com/wp-content/uploads/2023/07/Carry-bag-sample-kit.png",
+    "caution": [
+      "Ensure product is sealed before use to avoid contamination.",
+      "Keep away from moisture and direct sunlight.",
+      "Avoid over-application on small plants.",
+      "Wash hands after use.",
+      "Store in a ventilated place."
+    ],
+    "usage": [
+      "Apply directly to soil or mix with compost.",
+      "Use twice a month for sustainable growth.",
+      "Combine with organic pest control for full effect.",
+      "Spread evenly around roots for better absorption.",
+      "Water lightly after application."
+    ]
+  },
+  {
+    "id": 119,
+    "name": "NitroMax Fertilizer (Deluxe)",
+    "price": 5423.65,
+    "rating": 4.5,
+    "type": "Fertilizer",
+    "description": "Recommended by agronomists for high productivity and sustainability. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://cpimg.tistatic.com/6513418/b/4/nutrimax.jpg",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Seaweed Extract (Eco)",
+    "price": 24349.21,
+    "rating": 3.6,
+    "type": "Fertilizer",
+    "description": "Durable, weather-resistant, and suitable for small and large-scale farms. Ensures balanced nutrition and optimal growth for crops.",
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR76_ma922G1NIzq_TTuPUFBFJL-xhSjhKCVdlaY7xJdEAGc8we9ZTUPWD5NUPtHkKDuCxnSyqsJlcb6PmKjBKEflgBDLkeqeYuf6HBrO5k",
+    "caution": [
+      "Avoid direct skin or eye contact during application.",
+      "Store away from food and animal feed.",
+      "Do not apply during strong winds or rain.",
+      "Wash hands thoroughly after use.",
+      "Keep container tightly closed after use."
+    ],
+    "usage": [
+      "Mix recommended dose with water before application.",
+      "Apply evenly around plant base for best results.",
+      "Use once every 15 days during growing season.",
+      "Avoid overuse as it may harm plant roots.",
+      "Combine with organic compost for balanced nutrition."
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order History</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .order {
+      border: 1px solid #ddd;
+      margin: 10px 0;
+      padding: 15px;
+      border-radius: 10px;
+      background: #f9f9f9;
+    }
+    .order h3 { color: #333; }
+    .order-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #eee;
+      padding: 8px 0;
+    }
+    .order-item img {
+      width: 60px;
+      height: 60px;
+      border-radius: 8px;
+      margin-right: 10px;
+    }
+    .order-total {
+      font-weight: bold;
+      text-align: right;
+      margin-top: 10px;
+      color: #007b00;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1></h1>
+    
+    
+  </header>
+   <header class="navbar">
+    <div class="nav-left">
+      <h1>🛍️ Order History</h1>
+    </div>
+    <div class="nav-right">
+      <a href="index.html">Home</a>
+      <a href="cart.html">Cart 🛒</a>
+      <!-- <a href="order_history.html">📦 Order History</a> -->
+      <a href="contact.html">Contact Support</a>
+      <a href="javascript:void(0)" id="logout">Logout</a>
+    </div>
+  </header>
+
+
+  <div id="orderContainer"></div>
+  <button onclick="window.location.href='index.html'" class="btm">Back to Home</button>
+
+  <script src="order-history.js"></script>
+</body>
+</html>
